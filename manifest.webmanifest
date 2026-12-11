@@ -1,0 +1,16 @@
+{
+  "name": "عدّاد الصلاة على النبي ﷺ",
+  "short_name": "عدّاد الصلاة",
+  "description": "عدّاد هادئ للصلاة على النبي ﷺ، هدفه خمسة آلاف. يعمل بدون إنترنت ويحفظ عدّك.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d0b09",
+  "theme_color": "#0d0b09",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
